@@ -431,8 +431,9 @@ img{display:block;max-width:100%;height:auto}
 .bono-row{display:flex;flex-direction:column;border-bottom:1px solid rgba(31,42,39,0.088);transition:background .2s}
 .bono-row:last-child{border-bottom:none}
 .bono-row:hover{background:rgba(31,42,39,0.056)}
-.bono-row-img{width:100%;overflow:hidden;border-bottom:1px solid rgba(31,42,39,0.08);line-height:0;background:#F1EBDD}
-.bono-row-img img{width:100%;height:auto;object-fit:contain;display:block}
+.bono-row-img{width:100%;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden;border-bottom:1px solid rgba(31,42,39,0.08);line-height:0;background:#F1EBDD}
+.bono-row-img img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center;display:block}
+.bono-row:last-child .bono-row-img img{max-width:88%;max-height:88%}
 .bono-row-body{flex:1;padding:16px 18px;display:flex;align-items:flex-start;gap:12px}
 .bono-row-icon{flex-shrink:0;width:38px;height:38px;border-radius:10px;background:rgba(20,90,74,0.096);display:flex;align-items:center;justify-content:center;font-size:18px;border:1px solid rgba(20,90,74,0.144)}
 .bono-row-texts{flex:1;min-width:0}
